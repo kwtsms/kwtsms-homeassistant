@@ -21,7 +21,7 @@ All kwtSMS integrations: [kwtsms.com/integrations](https://www.kwtsms.com/integr
 ## Requirements
 
 - Home Assistant 2024.6 or later (tested on 2026.11.0).
-- A kwtSMS account with API access. [Free test account](https://www.kwtsms.com/cportal/signup/).
+- A kwtSMS account with API access. [Free test account](https://www.kwtsms.com/cportal/signup/?utm_source=homeassistant&utm_medium=readme&utm_campaign=integrations).
 
 ## Installation
 
